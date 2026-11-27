@@ -1,0 +1,105 @@
+
+/* ESTILOS GENERALES */
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f5f5e9;
+    color: #444444;
+    margin: 0;
+}
+
+/* ENCABEZADO */
+
+header {
+    background-color: #477a55;
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+
+header h1 {
+    font-size: 35px;
+}
+
+/* MENU DE NAVEGACION */
+
+nav {
+    background-color: #355b3d;
+    text-align: center;
+    padding: 18px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 15px;
+    font-weight: bold;
+}
+
+/* SECCIONES */
+
+section {
+    background-color: white;
+    margin: 25px;
+    padding: 25px;
+    text-align: center;
+}
+
+h2 {
+    color: #477a55;
+    font-size: 27px;
+}
+
+h3 {
+    color: #477a55;
+}
+
+/* IMAGENES */
+
+img {
+    margin: 10px;
+}
+
+/* ARTICULOS */
+
+article {
+    background-color: #f5f5e9;
+    margin: 20px;
+    padding: 20px;
+    border: 1px solid #cccccc;
+}
+
+/* ENLACES */
+
+a {
+    color: #477a55;
+}
+
+/* PIE DE PAGINA */
+
+footer {
+    background-color: #355b3d;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+/* DISEÑO RESPONSIVO */
+
+@media (max-width: 480px) {
+    img {
+        width: 90%;
+        height: auto;
+    }
+
+    nav a {
+        display: block;
+        margin: 10px;
+    }
+
+    section {
+        margin: 10px;
+        padding: 15px;
+    }
+}
+
